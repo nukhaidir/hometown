@@ -1,0 +1,158 @@
+/**
+Background(Body): #111111 (Nearly Black)
+Primary Text: #F0F0F0 (Off-White)
+Accent (Headers) #FFD700 (Gold/Saffron)
+Secondary Accent (Highlight): #FF007F (Neon Pink/Magenta)
+*/
+
+/* --- BASE & GLOBAL STYLES --- */
+body {
+    margin: 0;
+    background-color: #111111; /* Dark Background */
+    color: #F0F0F0; /* Light Text */
+    font-family: 'Poppins', sans-serif; /* Placeholder: replace with Google Font Link Later */
+    text-align: center;
+}
+
+h1, h2, h3 {
+    /* Oswald should be in quotes and spelled exactly right */
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase; /* Optional: adds a bold, modern look */
+}
+
+/* Make your subheadings (h2) and parahraphs (p) clear */
+h2 {
+    font-weight: 400;
+}
+
+h3 {
+    padding: 20px 0 10px 0;
+    color: #FFD700; /* Gold Accent for Section Titles */
+}
+
+/* Base style for all images inside sections */
+.card-img, .guide-img, .stretch-img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    background-image: url("images/wat-arun.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    
+    /* Flexbox to center the text */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    color: white;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+.hero h1 {
+    font-size: 3.5em;
+    margin: 0;
+}
+
+/* --- ACTIVITIES SECTION (Flexbox) --- */
+.activities {
+    padding: 40px 0;
+}
+
+.cards-container {
+    display: flex; /* Makes item flow horizontally */
+    justify-content: space-between; /* Puts space between the cards*/
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px; /* Add padding on the sides for smaller screens */
+}
+
+.card {
+    width: 30%;
+    background-color: #1E1E1E;
+    padding: 15px;
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s; /* Prepare for the hover effect */
+    
+}
+
+.card-img {
+    height: 180px;
+    border-radius: 20px; /* I slightly change from the suggested 4px */
+    margin-bottom: 10px;
+}
+
+/* --- GUIDE SECTION --- */
+.guide {
+    background-color: #000000; /* Darker background to separate it */
+    padding: 50px 0;
+}
+
+.guide-card {
+    display: flex; /* Enable horizontal layout */
+    max-width: 700px;
+    margin: 0 auto;
+    border-radius: 10px;
+    overflow: hidden; /* Ensures image corners are contained */
+    text-align: left;
+    box-shadow: 0 0 15px; /* Subtle gold glow rgba(255, 215, 0, 0.2) doesn't work */
+}
+
+.guide-img {
+    width: 40%; /* Image takes 40% of the card width */
+    height: auto;
+    object-fit: cover;
+}
+
+.guide-text {
+    width: 60%; /* Text takes 60% of the card width */
+    padding: 30px;
+}
+
+.guide-text h4 {
+    color: #FFD700;
+    margin-top: 20px;
+    font-style: italic;
+}
+
+/* --- NIGHTLIFE SECTION (STRETCH GOAL) --- */
+.stretch {
+    padding: 50px 0;
+}
+
+.stretch-card {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.stretch-img {
+    height: 400px;
+    object-fit: cover;
+    border: 5px solid #FF007F; /* NEON PINK BORDER! */
+    margin-bottom: 20px;
+}
+
+stretch-text {
+    padding: 0 20px;
+}
+
+/* --- HOVER EFFECT --- */
+
+.card:hover {
+    transform: scale(1.05); /* Slightly enlarges the card*/
+    box-shadow: 0 0 15px #FF007F; /* Adds a neon pink glow */
+    cursor: pointer; /* Changes the mouse icon to a hand */
+}
+
+/* Optional: Make the guide card feel clickable too */
+
+.guide-card:hover {
+    box-shadow: 0 0 20px; /* Stronger gold glow on hower rgba(255, 215, 0, 0.6) doesn't work */
+    cursor: pointer;
+}
